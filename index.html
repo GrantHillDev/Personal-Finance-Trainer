@@ -1,0 +1,65 @@
+<!DOCTYPE html><!--type in lorem, then hit tab, and it will generate a paragraph of text.-->
+<html lang="en"><!--JavaScript is a programmatic language. CSS and HTML are declarative languages, not programmatic.-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Trainer</title>
+    <link rel ="stylesheet" href ="index.css">
+</head>
+<body>
+    <h1>Personal Finance Trainer</h1><!--make a database containing all of the property tax rates by state; think of it like a chart.-->
+
+    <br>
+
+    <h2>Mortgage Calculator</h2>
+    
+    <div>
+        <label for="hmktval">Home Market Value: $</label>
+        <input type="number" id="hmktval" placeholder="$200,000+" min="200000">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="dpay%">Down Payment: %</label>
+        <input type="number" id="dpay%">
+        <label>=</label>
+        <label for="dpay$">Total Down Payment $</label>
+        <output type="number" id="dpay$"></output>
+    </div>
+
+    <br>
+  
+    <div>
+      <label for="prin">Principal: $</label>
+      <input type="number" id="prin">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="intr">Interest: %</label>
+        <input type="number" id="intr">
+    </div>
+
+    <br>
+    <div>
+        <label for="yrs">Loan Term: Yrs</label>
+        <input type="number" id="yrs" min="1" max="50">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="state">Select a State:</label>
+        <select id="state" name="state">
+            <option value="Alabama">Alabama</option>
+        
+        </select>
+    </div>
+    <script src="index.js"></script><!--Always keep your JavaScript code at the bottom of your HTML document's body just in case there's an error with your Javascript program.-->
+</body>
+<footer>
+
+</footer>
+</html>
